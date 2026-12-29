@@ -4,7 +4,7 @@ AI and systems engineer. I build LLM agents and computer vision systems in Pytho
 
 CS undergrad at RV University, Bengaluru.
 
-[Email](mailto:samarthpyati@gmail.com) · [LinkedIn](https://www.linkedin.com/in/samarth-pyati) · [Codeforces](https://codeforces.com/profile/samarthpyati) · [LeetCode](https://leetcode.com/u/samarthpyati/) · [Resume](./SamarthPyatiResume.pdf)
+[Email](mailto:samarthpyati@gmail.com) · [LinkedIn](https://www.linkedin.com/in/samarth-pyati) · [Codeforces](https://codeforces.com/profile/samarthpyati) · [LeetCode](https://leetcode.com/u/samarthpyati/)
 
 ### Experience
 
